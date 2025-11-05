@@ -16,6 +16,9 @@ babel and uses German labels for custom environments.
 
 `fancytitles `:  Uses fancy italics titles.
 
+`shorttitle`:  Puts the title of the talk in the footer, next to the
+names, instead of the section name.
+
 ## features
 
 *Blackboard Slides* are slides that only have a title but their content
@@ -31,7 +34,9 @@ If beamer is used with the handout option:
 Blackboard slides will not be shown.
 
 
-## example
+## examples
+
+there's also some real-world examples on my [home page](http://jakob.ruckel.de/project/cknopmpf/)
 
 ![example-0](example-imgs/example-0.png)
 ![example-1](example-imgs/example-1.png)
