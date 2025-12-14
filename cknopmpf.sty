@@ -105,8 +105,21 @@
 \ifdefined\cklighttheme
   \usecolortheme{seahorse}
   \usecolortheme{rose}
-  \definecolor{bleu}{HTML}{1155ee}
+
+  \definecolor{bleu}{HTML}{006b94} % BUW Medien Blue
+
   \setbeamercolor{structure}{fg=bleu}
+  \setbeamercolor{normal text}{bg=bleu!05!white}
+
+  \setbeamercolor*{palette primary}{use=structure,fg=white,bg=structure.fg}
+  \setbeamercolor*{palette secondary}{use=structure,fg=white,bg=structure.fg!75}
+  \setbeamercolor*{palette tertiary}{use=structure,fg=white,bg=structure.fg}
+  \setbeamercolor*{palette quaternary}{fg=white,bg=structure.fg!60!black}
+
+  \setbeamercolor{frametitle}{bg=structure.fg!85,fg=white}
+  \setbeamercolor{titlelike}{parent=palette primary,fg=structure.fg!50!black}
+  \setbeamercolor*{titlelike}{parent=palette primary}
+
   \colorlet{item}{red!20!-blue}
   %\setbeamercolor{frametitle}{bg=lightgray, fg=black}
 \else
