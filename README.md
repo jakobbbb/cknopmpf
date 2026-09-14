@@ -19,6 +19,8 @@ babel and uses German labels for custom environments.
 `shorttitle`:  Puts the title of the talk in the footer, next to the
 names, instead of the section name.
 
+`theoremnumbers`:  Number theorems, definition etc.
+
 ## features
 
 *Blackboard Slides* are slides that only have a title but their content

@@ -27,6 +27,9 @@
 \DeclareOption{fancytitles}{
   \def\ckfancytitles{1}
 }
+\DeclareOption{theoremnumbers}{
+  \def\cktheoremnumbers{1}
+}
 \ProcessOptions\relax
 
 \ifdefined\ckgerman
@@ -40,8 +43,14 @@
 \ifdefined\ckfancytitles
   \usepackage{pagella-otf}
   \setbeamerfont{structure}{family=\rmfamily, shape=\itshape}
+  \setmathfontface\mathsf{Fira Sans}
+  \newfontfamily\fira{Fira Sans}
+  \newcommand{\textfira}[1]{{\fira #1}}
 \fi
 
+\ifdefined\cktheoremnumbers
+  \setbeamertemplate{theorems}[numbered]
+\fi
 
 \newcommand*\ckauthorlist{}
 \newlength{\authorwidth}
@@ -167,25 +176,25 @@
 %-----------------------------------------------------------------------
 
 \ifdefined\ckgerman
-  \def\ckthmname{Satz.}
-  \def\ckexamplename{Beispiel.}
-  \def\cktaskname{Aufgabe.}
-  \def\ckcorname{Folgerung.}
+  \def\ckthmname{Satz}
+  \def\ckexamplename{Beispiel}
+  \def\cktaskname{Aufgabe}
+  \def\ckcorname{Folgerung}
 \else
-  \def\ckthmname{Theorem.}
-  \def\ckexamplename{Example.}
-  \def\cktaskname{Task.}
-  \def\ckcorname{Corollary.}
+  \def\ckthmname{Theorem}
+  \def\ckexamplename{Example}
+  \def\cktaskname{Task}
+  \def\ckcorname{Corollary}
 \fi
 
-\newtheorem{thm}{\ckthmname}[section]
+\newtheorem{thm}{\ckthmname}
 \newtheorem{cor}[thm]{\ckcorname}
-\newtheorem{lem}[thm]{Lemma.}
-\newtheorem{prop}[thm]{Proposition.}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
 \theoremstyle{definition}
-\newtheorem{defn}[thm]{Definition.}
+\newtheorem{defn}[thm]{Definition}
 \theoremstyle{remark}
-\newtheorem{rem}[thm]{Remark.}
+\newtheorem{rem}[thm]{Remark}
 \newtheorem{example}[thm]{\ckexamplename}
 \newtheorem{task}[thm]{\cktaskname}
 
