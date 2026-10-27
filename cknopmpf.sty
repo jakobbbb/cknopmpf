@@ -41,11 +41,24 @@
 \fi
 
 \ifdefined\ckfancytitles
-  \usepackage{pagella-otf}
-  \setbeamerfont{structure}{family=\rmfamily, shape=\itshape}
-  \setmathfontface\mathsf{Fira Sans}
+  \usepackage{fontspec}
+
+  \newfontfamily{\titlepagella}[
+    ItalicFont = texgyrepagella-italic.otf
+  ]{texgyrepagella-regular.otf}
+
+  \setbeamerfont{title}{
+    family=\titlepagella,
+    shape=\itshape
+  }
+  \setbeamerfont{frametitle}{
+    family=\titlepagella,
+    shape=\itshape
+  }
+
   \newfontfamily\fira{Fira Sans}
   \newcommand{\textfira}[1]{{\fira #1}}
+  \renewcommand{\mathsf}[1]{\text{\fira #1}}
 \fi
 
 \ifdefined\cktheoremnumbers
