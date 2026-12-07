@@ -187,16 +187,25 @@
   \def\ckcorname{Corollary}
 \fi
 
+
 \newtheorem{thm}{\ckthmname}
+\newtheorem*{thm*}{\ckthmname}
 \newtheorem{cor}[thm]{\ckcorname}
+\newtheorem*{cor*}{\ckcorname}
 \newtheorem{lem}[thm]{Lemma}
+\newtheorem*{lem*}{Lemma}
 \newtheorem{prop}[thm]{Proposition}
+\newtheorem*{prop*}{Proposition}
 \theoremstyle{definition}
 \newtheorem{defn}[thm]{Definition}
+\newtheorem*{defn*}{Definition}
 \theoremstyle{remark}
 \newtheorem{rem}[thm]{Remark}
+\newtheorem*{rem*}{Remark}
 \newtheorem{example}[thm]{\ckexamplename}
+\newtheorem*{example*}{\ckexamplename}
 \newtheorem{task}[thm]{\cktaskname}
+\newtheorem*{task*}{\cktaskname}
 
 \newcommand{\noqed}{
   \renewcommand{\qed}{\hfill\dots}
